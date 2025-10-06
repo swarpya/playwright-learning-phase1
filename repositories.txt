@@ -1,0 +1,182 @@
+Name: playwright-learning-phase1
+URL: https://github.com/swarpya/playwright-learning-phase1
+Description: Phase 1: Learning Playwright automation testing - comprehensive tutorial and hands-on projects
+Language: 
+Stars: 0
+Updated: 2025-10-06T06:56:50Z
+---
+Name: airflowAIagent
+URL: https://github.com/swarpya/airflowAIagent
+Description: 
+Language: Python
+Stars: 0
+Updated: 2025-09-09T06:19:32Z
+---
+Name: airflowLLM
+URL: https://github.com/swarpya/airflowLLM
+Description: 
+Language: 
+Stars: 0
+Updated: 2025-08-30T02:17:28Z
+---
+Name: RAG-Prototype
+URL: https://github.com/swarpya/RAG-Prototype
+Description: 
+Language: 
+Stars: 0
+Updated: 2025-08-22T22:47:01Z
+---
+Name: english-french-marathi-translator
+URL: https://github.com/swarpya/english-french-marathi-translator
+Description: 
+Language: JavaScript
+Stars: 0
+Updated: 2025-08-13T15:58:36Z
+---
+Name: data_analytics
+URL: https://github.com/swarpya/data_analytics
+Description: 
+Language: Python
+Stars: 0
+Updated: 2025-08-11T16:49:35Z
+---
+Name: crispy-octo-carnival
+URL: https://github.com/swarpya/crispy-octo-carnival
+Description: 
+Language: Python
+Stars: 0
+Updated: 2025-05-24T02:42:16Z
+---
+Name: 1bitv1
+URL: https://github.com/swarpya/1bitv1
+Description: 
+Language: 
+Stars: 0
+Updated: 2025-05-13T18:39:06Z
+---
+Name: 1bit
+URL: https://github.com/swarpya/1bit
+Description: 
+Language: 
+Stars: 0
+Updated: 2025-05-13T16:21:19Z
+---
+Name: RAG_CHAT
+URL: https://github.com/swarpya/RAG_CHAT
+Description: 
+Language: Python
+Stars: 0
+Updated: 2025-05-10T16:46:36Z
+---
+Name: GemmaThinkingTrained
+URL: https://github.com/swarpya/GemmaThinkingTrained
+Description: 
+Language: 
+Stars: 0
+Updated: 2025-05-10T15:56:42Z
+---
+Name: MemoryChatUsingDIFFERENTtechniques
+URL: https://github.com/swarpya/MemoryChatUsingDIFFERENTtechniques
+Description: 
+Language: Python
+Stars: 0
+Updated: 2025-05-09T17:17:56Z
+---
+Name: MemoryChat
+URL: https://github.com/swarpya/MemoryChat
+Description: 
+Language: Python
+Stars: 0
+Updated: 2025-05-09T14:17:20Z
+---
+Name: gyanova_v4
+URL: https://github.com/swarpya/gyanova_v4
+Description: 
+Language: Python
+Stars: 0
+Updated: 2025-05-02T19:20:23Z
+---
+Name: wtecc-CICD_PracticeCode
+URL: https://github.com/swarpya/wtecc-CICD_PracticeCode
+Description: CICD_PracticeCode
+Language: Python
+Stars: 0
+Updated: 2025-03-03T02:08:50Z
+---
+Name: pip
+URL: https://github.com/swarpya/pip
+Description: 
+Language: JavaScript
+Stars: 0
+Updated: 2025-03-01T22:14:53Z
+---
+Name: Pipeline
+URL: https://github.com/swarpya/Pipeline
+Description: 
+Language: Python
+Stars: 0
+Updated: 2025-03-01T21:47:11Z
+---
+Name: LLM
+URL: https://github.com/swarpya/LLM
+Description: 
+Language: 
+Stars: 0
+Updated: 2025-01-25T03:35:08Z
+---
+Name: Hand2Text
+URL: https://github.com/swarpya/Hand2Text
+Description: 
+Language: TypeScript
+Stars: 0
+Updated: 2024-11-12T18:23:36Z
+---
+Name: Gant-Chart-Concept
+URL: https://github.com/swarpya/Gant-Chart-Concept
+Description: 
+Language: TypeScript
+Stars: 0
+Updated: 2024-11-04T03:04:51Z
+---
+Name: swaroop-interview-bot
+URL: https://github.com/swarpya/swaroop-interview-bot
+Description: 
+Language: TypeScript
+Stars: 0
+Updated: 2024-10-31T18:04:30Z
+---
+Name: portfolio
+URL: https://github.com/swarpya/portfolio
+Description: 
+Language: TypeScript
+Stars: 0
+Updated: 2024-10-30T19:45:01Z
+---
+Name: HarshalsFirness
+URL: https://github.com/swarpya/HarshalsFirness
+Description: Repository for harshals fitness
+Language: HTML
+Stars: 0
+Updated: 2024-07-10T05:40:23Z
+---
+Name: CramersRuleCPP
+URL: https://github.com/swarpya/CramersRuleCPP
+Description: 
+Language: C++
+Stars: 0
+Updated: 2024-05-24T03:55:19Z
+---
+Name: matrixMulBasic
+URL: https://github.com/swarpya/matrixMulBasic
+Description: matrix multiplication with 1D array
+Language: JavaScript
+Stars: 0
+Updated: 2024-05-22T22:02:58Z
+---
+Name: swarpya
+URL: https://github.com/swarpya/swarpya
+Description: Config files for my GitHub profile.
+Language: 
+Stars: 0
+Updated: 2021-10-03T11:33:53Z
+---

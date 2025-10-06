@@ -1,0 +1,18 @@
+{
+  "name": "playwright-learning-phase1",
+  "version": "1.0.0",
+  "description": "Phase 1: Learning Playwright automation testing - comprehensive tutorial and hands-on projects",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.55.1"
+  }
+}
